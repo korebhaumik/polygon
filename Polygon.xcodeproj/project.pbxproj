@@ -150,7 +150,7 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 1020;
 				LastUpgradeCheck = 2700;
-				ORGANIZATIONNAME = "Ryan Hanson";
+				ORGANIZATIONNAME = "Bhaumik Kore";
 				TargetAttributes = {
 					9824700822AF9B7D0037B409 = {
 						CreatedOnToolsVersion = 10.2.1;
