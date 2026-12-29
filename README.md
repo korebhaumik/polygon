@@ -44,4 +44,3 @@ Polygon exists because of the work of others:
 - [Spectacle](https://github.com/eczarny/spectacle) by Eric Czarny, which Rectangle is based on
 - [MASShortcut](https://github.com/rxhanson/MASShortcut), created by Vadim Shpakovski and maintained as a fork by Ryan Hanson, for shortcut recording
 - [Sparkle](https://sparkle-project.org) by Andy Matuschak and the Sparkle Project contributors, for the update framework
-- App icon by Giovanni Maria Cusaro (@gmcusaro), with the Liquid Glass version by [Alexander Käßner](https://www.alexkaessner.de) (@alexkaessner)
