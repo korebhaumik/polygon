@@ -30,7 +30,7 @@ struct AppSettingsView: View {
 
     var body: some View {
         Form {
-            // MARK: - App & Updates
+            // MARK: - App
             Section {
                 Toggle("Launch on login", isOn: $viewModel.launchOnLogin)
                 Toggle("Hide menu bar icon", isOn: $viewModel.hideMenuBarIcon)
@@ -43,16 +43,13 @@ struct AppSettingsView: View {
             }
             
             Section {
-                HStack {
-                    Button(viewModel.hasPendingUpdate ? "Update Available…" : "Check for Updates…") {
-                        viewModel.checkForUpdates()
-                    }
-                    Spacer()
+                LabeledContent {
                     Text(viewModel.versionString)
                         .foregroundColor(.secondary)
                         .font(.callout)
+                } label: {
+                    Text(verbatim: "Polygon")
                 }
-                Toggle("Check for updates automatically", isOn: $viewModel.checkForUpdatesAutomatically)
             }
 
             Section {

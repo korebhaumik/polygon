@@ -43,4 +43,3 @@ Polygon exists because of the work of others:
 - [Rectangle](https://github.com/rxhanson/Rectangle) by Ryan Hanson and its [contributors](https://github.com/rxhanson/Rectangle/graphs/contributors), which this project is a fork of
 - [Spectacle](https://github.com/eczarny/spectacle) by Eric Czarny, which Rectangle is based on
 - [MASShortcut](https://github.com/rxhanson/MASShortcut), created by Vadim Shpakovski and maintained as a fork by Ryan Hanson, for shortcut recording
-- [Sparkle](https://sparkle-project.org) by Andy Matuschak and the Sparkle Project contributors, for the update framework
