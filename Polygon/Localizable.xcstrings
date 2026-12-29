@@ -10394,85 +10394,85 @@
         }
       }
     },
-    "Copyright © 2019-2026 Ryan Hanson. All rights reserved." : {
+    "Copyright © 2026 Bhaumik Kore. All rights reserved." : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. All rights reserved."
+            "value" : "Copyright © 2026 Bhaumik Kore. All rights reserved."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. Todos los derechos reservados."
+            "value" : "Copyright © 2026 Bhaumik Kore. Todos los derechos reservados."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. Todos los derechos reservados."
+            "value" : "Copyright © 2026 Bhaumik Kore. Todos los derechos reservados."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "حق نشر © 2019-2026 Ryan Hanson. تمامی حقوق محفوظ است."
+            "value" : "حق نشر © 2026 Bhaumik Kore. تمامی حقوق محفوظ است."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "कॉपीराइट © 2019-2026 Ryan Hanson। सर्वाधिकार सुरक्षित।"
+            "value" : "कॉपीराइट © 2026 Bhaumik Kore। सर्वाधिकार सुरक्षित।"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. Tutti i diritti riservati."
+            "value" : "Copyright © 2026 Bhaumik Kore. Tutti i diritti riservati."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. All rights reserved."
+            "value" : "Copyright © 2026 Bhaumik Kore. All rights reserved."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. Todos os direitos reservados."
+            "value" : "Copyright © 2026 Bhaumik Kore. Todos os direitos reservados."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. Все права защищены."
+            "value" : "Copyright © 2026 Bhaumik Kore. Все права защищены."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Telif Hakkı © 2019-2026 Ryan Hanson. Tüm hakları saklıdır."
+            "value" : "Telif Hakkı © 2026 Bhaumik Kore. Tüm hakları saklıdır."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. Усі права захищено."
+            "value" : "Copyright © 2026 Bhaumik Kore. Усі права захищено."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson。保留所有权利。"
+            "value" : "Copyright © 2026 Bhaumik Kore。保留所有权利。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copyright © 2019-2026 Ryan Hanson. 保留一切權利。"
+            "value" : "Copyright © 2026 Bhaumik Kore. 保留一切權利。"
           }
         }
       }

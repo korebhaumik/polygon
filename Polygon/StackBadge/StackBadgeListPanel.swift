@@ -1,9 +1,4 @@
-//
-//  StackBadgeListPanel.swift
-//  Polygon
-//
-//  Copyright © 2026 Ryan Hanson. All rights reserved.
-//
+/// StackBadgeListPanel.swift
 
 import Cocoa
 

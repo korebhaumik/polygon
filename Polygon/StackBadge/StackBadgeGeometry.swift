@@ -1,9 +1,4 @@
-//
-//  StackBadgeGeometry.swift
-//  Polygon
-//
-//  Copyright © 2026 Ryan Hanson. All rights reserved.
-//
+/// StackBadgeGeometry.swift
 
 import Foundation
 

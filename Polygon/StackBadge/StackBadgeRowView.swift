@@ -1,9 +1,4 @@
-//
-//  StackBadgeRowView.swift
-//  Polygon
-//
-//  Copyright © 2026 Ryan Hanson. All rights reserved.
-//
+/// StackBadgeRowView.swift
 
 import Cocoa
 
