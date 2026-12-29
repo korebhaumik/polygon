@@ -20,3 +20,23 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+About this project
+
+Polygon is a fork of Rectangle, extended for the personal use of its author
+(https://github.com/korebhaumik). Anyone who wants to use this fork is free to
+do so under the MIT License above.
+
+Credits
+
+- Rectangle by Ryan Hanson and contributors
+  https://github.com/rxhanson/Rectangle
+- Spectacle by Eric Czarny, which Rectangle is based on
+  https://github.com/eczarny/spectacle
+- MASShortcut by Vadim Shpakovski, forked by Ryan Hanson
+  https://github.com/rxhanson/MASShortcut
+- Sparkle by Andy Matuschak and the Sparkle Project contributors
+  https://sparkle-project.org
+- App icon by Giovanni Maria Cusaro; Liquid Glass version by Alexander Käßner
