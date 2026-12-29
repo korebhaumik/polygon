@@ -383,6 +383,24 @@ class ConfigImportTests: XCTestCase {
         wait(for: [handled], timeout: 1)
     }
 
+    func testImportIgnoresRemovedUpdatePreference() throws {
+        let removedKey = "SUEnableAutomaticChecks"
+        let storedValue = UserDefaults.standard.object(forKey: removedKey)
+        let original = Defaults.gapSize.value
+        UserDefaults.standard.removeObject(forKey: removedKey)
+        defer {
+            UserDefaults.standard.set(storedValue, forKey: removedKey)
+            Defaults.gapSize.value = original
+        }
+        try loadConfig(shortcuts: [:], defaults: [
+            removedKey: CodableDefault(bool: true),
+            Defaults.gapSize.key: CodableDefault(float: original + 1)
+        ])
+
+        XCTAssertEqual(Defaults.gapSize.value, original + 1)
+        XCTAssertNil(UserDefaults.standard.object(forKey: removedKey))
+    }
+
     func testImportClearsOmittedActiveShortcut() throws {
         try XCTSkipIf(true, "Flaky: intermittently fails the XCTAssertNil. Skipped until the cause is found.")
 
